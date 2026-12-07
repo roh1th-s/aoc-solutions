@@ -1,0 +1,4 @@
+# Cargo.toml at the repository root
+[workspace]
+members = ["2023", "2026"]
+resolver = "2"
