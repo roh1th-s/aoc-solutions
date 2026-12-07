@@ -250,7 +250,7 @@ fn part2(tile_grid: &Vec<Vec<Tile>>, start_coord: Coord2D) -> u64 {
     n_enclosed_points
 }
 pub fn main() {
-    let input = String::from_utf8(include_bytes!("sample_input_data/day10.txt").to_vec()).unwrap();
+    let input = String::from_utf8(include_bytes!("../../sample_input_data/day10.txt").to_vec()).unwrap();
     let (tile_grid, start_coord) = parse_grid(&input);
     println!("{}", part1(&tile_grid, start_coord));
     println!("{}", part2(&tile_grid, start_coord));
