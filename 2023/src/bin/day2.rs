@@ -69,7 +69,7 @@ fn part2(games: &Vec<String>) -> u32 {
 }
 
 pub fn main() {
-    let games = include_bytes!("sample_input_data/day2.txt")
+    let games = include_bytes!("../../sample_input_data/day2.txt")
         .split(|c| c == &b'\n')
         .map(|line| String::from_utf8(line.to_vec()).unwrap())
         .collect::<Vec<String>>();

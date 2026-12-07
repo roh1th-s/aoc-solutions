@@ -171,7 +171,7 @@ fn part2(seeds: &Vec<u64>, parsed_data: &AlmanacData) -> u64 {
 
 pub fn main() {
     let (seeds, parsed_data) = parse_sections_of_almanac(
-        String::from_utf8(include_bytes!("sample_input_data/day5.txt").to_vec()).unwrap(),
+        String::from_utf8(include_bytes!("../../sample_input_data/day5.txt").to_vec()).unwrap(),
     );
 
     println!("{:?}", part1(&seeds, &parsed_data));

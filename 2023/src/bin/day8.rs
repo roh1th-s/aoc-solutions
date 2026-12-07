@@ -109,7 +109,7 @@ fn part2(instructions: &Vec<char>, node_map: &NodeMap) -> u64 {
 }
 
 pub fn main() {
-    let input = String::from_utf8(include_bytes!("sample_input_data/day8.txt").to_vec()).unwrap();
+    let input = String::from_utf8(include_bytes!("../../sample_input_data/day8.txt").to_vec()).unwrap();
     let (instructions, node_map) = parse_input(&input);
 
     //println!("{}", part1(&instructions, &node_map));

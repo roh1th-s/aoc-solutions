@@ -1,3 +1,3 @@
-# Advent of code 2023 Solutions
+# Advent of code Solutions
 
-My solutions for [AOC 2023](https://adventofcode.com/2023) in Rust.
+My solutions for [AOC](https://adventofcode.com) grouped by year.

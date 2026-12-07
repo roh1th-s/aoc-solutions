@@ -1,4 +1,2 @@
-/target
+target
 .vscode
-
-src/bin/input_data

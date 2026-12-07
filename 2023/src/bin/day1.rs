@@ -81,7 +81,7 @@ fn part2(input_lines: &Vec<String>) -> u32 {
 }
 
 pub fn main() {
-    let lines = include_bytes!("sample_input_data/day1.txt")
+    let lines = include_bytes!("../../sample_input_data/day1.txt")
         .split(|c| c == &b'\n')
         .map(|line| String::from_utf8(line.to_vec()).unwrap())
         .collect::<Vec<String>>();

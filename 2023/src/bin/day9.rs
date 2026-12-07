@@ -84,7 +84,7 @@ fn part2(histories: &Vec<Vec<i64>>) -> i64 {
 }
 
 fn main() {
-    let input = String::from_utf8(include_bytes!("sample_input_data/day9.txt").to_vec()).unwrap();
+    let input = String::from_utf8(include_bytes!("../../sample_input_data/day9.txt").to_vec()).unwrap();
     let histories = parse_input(&input);
 
     println!("{}", part1(&histories));
